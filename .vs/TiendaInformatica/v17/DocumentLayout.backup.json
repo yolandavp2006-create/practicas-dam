@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5983484D-1EB7-4F39-A7D0-00FBAD4A601B}|TiendaInformaticaTest\\TiendaInformaticaTest.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformaticatest\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5983484D-1EB7-4F39-A7D0-00FBAD4A601B}|TiendaInformaticaTest\\TiendaInformaticaTest.vbproj|solutionrelative:tiendainformaticatest\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\structure.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\structure.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\class1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\class2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\class2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\class3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\class3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\enum.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\enum.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|c:\\users\\villa\\onedrive\\dam\\entornos de desarrollo\\visual basic\\tiendainformatica\\tiendainformatica\\tiendainformatica.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BAC10446-64AF-4587-BB28-6593C91A84A1}|TiendaInformatica\\TiendaInformatica.vbproj|solutionrelative:tiendainformatica\\tiendainformatica.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Structure.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Structure.vb",
+              "RelativeDocumentMoniker": "TiendaInformatica\\Structure.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Structure.vb",
+              "RelativeToolTip": "TiendaInformatica\\Structure.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T19:47:46.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enum.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Enum.vb",
+              "RelativeDocumentMoniker": "TiendaInformatica\\Enum.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Enum.vb",
+              "RelativeToolTip": "TiendaInformatica\\Enum.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T19:44:23.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TiendaInformatica",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\TiendaInformatica.vbproj",
+              "RelativeDocumentMoniker": "TiendaInformatica\\TiendaInformatica.vbproj",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\TiendaInformatica.vbproj",
+              "RelativeToolTip": "TiendaInformatica\\TiendaInformatica.vbproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-03-22T19:15:54.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformaticaTest\\Program.vb",
+              "RelativeDocumentMoniker": "TiendaInformaticaTest\\Program.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformaticaTest\\Program.vb",
+              "RelativeToolTip": "TiendaInformaticaTest\\Program.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T19:29:16.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class3.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class3.vb",
+              "RelativeDocumentMoniker": "TiendaInformatica\\Class3.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class3.vb",
+              "RelativeToolTip": "TiendaInformatica\\Class3.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T19:25:34.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class2.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class2.vb",
+              "RelativeDocumentMoniker": "TiendaInformatica\\Class2.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class2.vb",
+              "RelativeToolTip": "TiendaInformatica\\Class2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T19:16:09.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.vb",
+              "DocumentMoniker": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class1.vb",
+              "RelativeDocumentMoniker": "TiendaInformatica\\Class1.vb",
+              "ToolTip": "C:\\Users\\villa\\OneDrive\\DAM\\Entornos de Desarrollo\\Visual Basic\\TiendaInformatica\\TiendaInformatica\\Class1.vb",
+              "RelativeToolTip": "TiendaInformatica\\Class1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-22T18:58:09.304Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
